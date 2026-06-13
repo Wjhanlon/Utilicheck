@@ -7,13 +7,16 @@
     "packages/*"
   ],
   "scripts": {
-    "dev":         "turbo run dev",
-    "build":       "turbo run build",
-    "lint":        "turbo run lint",
-    "type-check":  "turbo run type-check",
-    "test":        "turbo run test",
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "type-check": "turbo run type-check",
+    "test": "turbo run test",
     "db:generate": "turbo run db:generate --filter=@utilicheck/db",
-    "db:migrate":  "turbo run db:migrate  --filter=@utilicheck/db",
-    "db:studio":   "turbo run db:studio   --filter=@utilicheck/db"
+    "db:migrate": "turbo run db:migrate  --filter=@utilicheck/db",
+    "db:studio": "turbo run db:studio   --filter=@utilicheck/db"
+  },
+  "devDependencies": {
+    "tailwind": "^4.0.0"
   }
 }
